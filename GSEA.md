@@ -1,6 +1,6 @@
 # Gene Set Enrichment Analysis
 
-Gene Set Enrichment Analysis, or **GSEA**, is a computational method that determines whether an _a priori_ defined set of genes shows statistically significant, concordant differences between two biological states.[1](wiki/GSEA)
+Gene Set Enrichment Analysis, or **GSEA**, is a computational method that determines whether an _a priori_ defined set of genes shows statistically significant, concordant differences between two biological states.[[1|https://github.com/piratevax/bite_project/wiki/GSEA]]
 
 ## Inputs
 ### Data files
