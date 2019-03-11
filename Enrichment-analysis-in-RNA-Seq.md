@@ -1,0 +1,21 @@
+# Enrichment analysis in RNA-Seq
+
+## General overview
+
+## GSEA
+SEE : [[GSEA|https://github.com/piratevax/bite_project/wiki/GSEA]]
+
+
+## SEA
+See : [[SEA|https://github.com/piratevax/bite_project/wiki/SEA]]
+
+Several critics emerged regarding factors that defined (and still define) GSEA. These critics concerned the correlation-weighted Kolmogorov–Smirnov test and its statistic for its lack of sensitivity, the normalized enrichment score, the false discovery rate calculation, or the superfluity of its null distribution and its impact on calculations.
+Despite its impovement over GSEA flaws, SEA also has its limits. The assumption of independence can be considered as too simplifying, as correlation between genes cannot be excluded. 
+
+The limits that are implied in both methods led to the decision to use both methods with a critical eye.
+
+## External Sources
+Tamayo, P. et al. (2016) ‘The limitations of simple gene set enrichment analysis assuming gene independence’, Statistical Methods in Medical Research, 25(1), pp. 472–487. doi: 10.1177/0962280212460441.
+
+
+Subramanian, A. et al. (2005) ‘Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles’, Proceedings of the National Academy of Sciences Oct, 102 (43) 15545-15550. doi: 10.1073/pnas.0506580102
