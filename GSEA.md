@@ -2,7 +2,7 @@
 
 **Gene Set Enrichment Analysis**, or **GSEA**, is a computational method that determines whether an _a priori_ defined set of genes shows statistically significant, concordant differences between two biological states.[[1|https://github.com/piratevax/bite_project/wiki/GSEA/#gsea-documentation]].
 The method is developed and maintained by the Broad Institute.
-The GSEA compares molecular profile data against a gene set database to provide and enrichment analysis[[2|https://github.com/piratevax/bite_project/wiki/Enrichment-analysis]].
+The GSEA compares molecular profile data against a gene set database to provide and enrichment analysis[[[2]|https://github.com/piratevax/bite_project/wiki/Enrichment-analysis]].
 
 ## Inputs
 ### Data files
