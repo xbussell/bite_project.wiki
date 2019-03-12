@@ -1,9 +1,12 @@
 # Enrichment analysis in RNA-Seq
 
 ## General overview
+RNA-Seq result in a differential expression profile : a set of _significantly differentially expressed_ genes. However, no indication is given about whether the gene functions in the set are relevant to this expression profile. **Enrichment analysis** assesses this by a statistical identification of under-represented and over-represented classes of genes.
+These 'classes' and 'functions' correspond to classifications made by various bioinformatics initiatives, such as : the Gene Ontology for cellular components, molecular functions or biological processes; InterPro for protein domain classification or Kegg PATHWAY for pathways.
+
 
 ## GSEA
-SEE : [[GSEA|https://github.com/piratevax/bite_project/wiki/GSEA]]
+See : [[GSEA|https://github.com/piratevax/bite_project/wiki/GSEA]]
 
 
 ## SEA
