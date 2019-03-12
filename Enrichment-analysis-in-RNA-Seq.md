@@ -13,6 +13,6 @@ See : [[GSEA|https://github.com/piratevax/bite_project/wiki/GSEA]]
 See : [[SEA|https://github.com/piratevax/bite_project/wiki/SEA]]
 
 Several critics emerged regarding factors that defined (and still define) GSEA. These critics concerned the correlation-weighted Kolmogorov–Smirnov test and its statistic for its lack of sensitivity, the normalized enrichment score, the false discovery rate calculation, or the superfluity of its null distribution and its impact on calculations.
-Despite its claimed impovement over GSEA flaws, SEA also has limits. The assumption of independence can be considered too simplifying, as correlation between genes cannot be excluded [[(Tamayo, P. et al. (2016))|doi.org/10.1177/0962280212460441]]. 
+Despite its claimed impovement over GSEA flaws, SEA also has limits. The assumption of independence can be considered too simplifying, as correlation between genes cannot be excluded [[(Tamayo, P. et al. (2016))|http://www.doi.org/10.1177/0962280212460441]]. 
 
 The limits that are implied in both methods led to the decision to use both methods with a critical eye.
