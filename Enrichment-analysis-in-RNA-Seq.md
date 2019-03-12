@@ -17,8 +17,8 @@ Despite its claimed impovement over GSEA flaws, SEA also has limits. The assumpt
 
 The limits that are implied in both methods led to the decision to use both methods with a critical eye.
 
-# External Sources
+## External Sources
 
 # Subramanian, A. et al. (2005) ‘Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles’, Proceedings of the National Academy of Sciences Oct, 102 (43) 15545-15550. doi: 10.1073/pnas.0506580102
 
-## Tamayo, P. et al. (2016) ‘The limitations of simple gene set enrichment analysis assuming gene independence’, Statistical Methods in Medical Research, 25(1), pp. 472–487. doi: 10.1177/0962280212460441.
+# Tamayo, P. et al. (2016) ‘The limitations of simple gene set enrichment analysis assuming gene independence’, Statistical Methods in Medical Research, 25(1), pp. 472–487. doi: 10.1177/0962280212460441.
