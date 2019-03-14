@@ -17,5 +17,3 @@ Several critics emerged regarding factors that defined (and still define) GSEA. 
 Despite its claimed impovement over GSEA flaws, SEA also has limits. The assumption of independence can be considered too simplifying, as correlation between genes cannot be excluded ([[Tamayo, P. et al., 2016|http://www.doi.org/10.1177/0962280212460441]]). 
 
 The limits implied in these methods led to the decision to use both methods with a critical eye.
-
-## Enrichment analysis in the context of poorly annotated genomes
