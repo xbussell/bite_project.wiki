@@ -2,17 +2,15 @@
 
 ## Inputs
 
-
 ### Data files
-
 
 ### Parameters
 
 
 ## Outputs
 
-
 ### Use in BITE Analysis
+
 
 ## Sources and external links
   ### [GSEA Documentation](https://software.broadinstitute.org/gsea/index.jsp)
